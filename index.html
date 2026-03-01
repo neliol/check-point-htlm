@@ -1,139 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio</title>
+    <title>Portfolio - Lionel</title>
+    <link rel="stylesheet" href="style.css"> <!-- lien vers le CSS externe -->
 </head>
 <body>
-    <!-- barre de navigation -->
+
+    <!-- Navigation -->
     <header>
         <nav>
             <ul>
-                <li><a href="">acceuil</a></li>
-                <li><a href="">A propos</a></li>
-                <li><a href="">Experience professionnel</a></li>
-                <li><a href="">cv</a></li>
-                <li><a href="">contact</a></li>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-              <!-- section acceuil -->
-
-                 <h1>acceuil
-                
-                 </h1> 
-
-             Bienvenue sur mon portfolio. Decouvrez mes projet,mes competences et mon espace web
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- section a propos -->
-
-    <section>
-        <h1>a propos de moi</h1> <img src="image/image 1.webp"width=150px alt="photo"><br>
-
-              <audio id="mon audio" controls src="audio/ttsMP3.com_VoiceText_2026-2-26_17-44-43.mp3" ></audio>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        <p>je suis lionel marie johan ouedraogo 16 ans 
-            je suis eleve à l'etablissement cours sacré coeur de dakar 
-            je suis en classe de troisieme . je suis de nationalite burkinabe
-    
-        </p>
-        
-
-
-
+    <!-- Accueil -->
+    <section id="accueil">
+        <h1>Accueil</h1>
+        <p>Bienvenue sur mon portfolio. Découvrez mes projets, mes compétences et mon espace web.</p>
     </section>
 
+    <!-- À propos -->
+    <section id="apropos">
+        <h1>À propos de moi</h1>
+        <img src="image/image 1.webp" width="150" alt="photo">
+        <audio id="mon-audio" controls src="audio/ttsMP3.com_VoiceText_2026-2-26_17-44-43.mp3"></audio>
+        <p>Je suis Lionel Marie Johan Ouedraogo, 16 ans.  
+           Je suis élève à l'établissement Cours Sacré Cœur de Dakar, en classe de troisième.  
+           Je suis de nationalité burkinabé.
+        </p>
+    </section>
 
+    <!-- Expérience -->
+    <section id="experience">
+        <h1>Expérience professionnelle</h1>
+        <img src="image/brevet.jpg" width="250" alt="photo">
+        <p>Je suis actuellement élève en classe de troisième, poursuivant ma scolarité avec l'objectif d'obtenir mon brevet de fin d'année.  
+           J'ai obtenu mon diplôme de fin d'école primaire, ce qui m'a permis de consolider mes bases en français, mathématiques et culture générale.
+        </p>
+    </section>
 
-    <!-- section experience professionel -->
-     <h1>experience professionnel professionel</h1>
-     <img src="image/brevet.jpg" width=250 alt="photo">
-     <p>Je suis actuellement eleve en classe de troisieme,<br>
-        je poursuis ma scolarite avec l'objectif d'obtenir mon brevet <br>
-        de fin d'annee. j'ai obtenu mon diplome de fin d'annee du primaire <br>
-        ce qui m'a permis de consolider mes bases en français en mathematique et en culture general
+    <!-- CV -->
+    <section id="cv">
+        <h1>CV</h1>
+        <p>Élève en classe de troisième, sérieux, motivé et curieux, je souhaite effectuer un stage d’observation afin de découvrir le monde professionnel et développer mes compétences.  
+           Je suis ponctuel, respectueux et impliqué dans mon travail.
+        </p>
+        <h2>Parcours scolaire</h2>
+        <p>
+        2025 – 2026 : Classe de Troisième – Collège (Cours Sacré Cœur)  
+        Diplôme National du Brevet : en préparation  
+        <br>
+        2022 : Diplôme de fin d’école primaire obtenu
+        </p>
+    </section>
 
-     </p>
+    <!-- Contact -->
+    <section id="contact">
+        <h1>Contact</h1>
+        <p>Vous pouvez me contacter en utilisant ce formulaire ou en m'envoyant un mail : <a href="https://mail.google.com" target="_blank">email</a></p>
 
+        <h2>Formulaire de contact</h2>
+        <form action="">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" placeholder="Votre nom" required>
 
+            <label for="email">Email :</label>
+            <input type="text" id="email" placeholder="Votre email" required>
 
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
 
-
-
-
-
-
-    <!-- section cv -->
-
-   <h1>CV</h1>
-   <p>Élève en classe de troisième, sérieux, motivé et curieux, je souhaite effectuer un stage d’observation afin de découvrir le monde professionnel et développer mes compétences. Je suis ponctuel, respectueux et impliqué dans mon travail.
-    2025 – 2026
-Classe de Troisième – Collège (cours sacré coeur)
-Diplôme National du Brevet : en préparation
-
-2022
-Diplôme de fin d’école primaire obtenu
-   </p>
-
-
-
-
-
-
-
-
-
-
-    <!-- section contact -->
-
-<h1>contact</h1>Vous pouvez me contacter en utilisant ce formulaire ou en m'envoyant un mail <br>
-<a href="https://mail.google.com" target="_blank">email</a>
-<h2>formulaire de contact</h2><br>
-<form action=""></form>
-<label for="nom">nom:</label>
-<input type="text" id="nom" placeholder="votre nom"required>
-<br>
-<label for="email">email:</label>
-<input type="text" id="email" placeholder="votre email" required><br>
-
-<button type="submit">envoyer</button>
-
-<footer>
-    <p>&copy;2026 LIONEL MARIE JOHAN OUEDRAOGO. TOUT DROIT RESERVE</p>
-</footer>
-
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lionel Marie Johan Ouedraogo. Tous droits réservés</p>
+    </footer>
 
 </body>
 </html>
